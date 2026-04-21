@@ -1,0 +1,3 @@
+Contact: mailto:pugluv.nft@gmail.com
+Preferred-Languages: en
+Canonical: https://www.pugfleet.com/.well-known/security.txt
